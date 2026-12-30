@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy (Draft) — Kids Math</title>
+  <style>
+    :root {
+      --bg: #F7F6FF;
+      --card: #FFFFFF;
+      --primary: #7357E8;
+      --text: #25243A;
+      --muted: #5C5B73;
+      --border: #E5E2F8;
+      --warn-bg: #FFF7E6;
+      --warn-border: #FFB84D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 28px 36px;
+      box-shadow: 0 8px 28px rgba(115, 87, 232, 0.08);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      color: var(--primary);
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.15rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    a { color: var(--primary); }
+    .meta {
+      margin: 12px 0 20px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+    .meta div { margin: 4px 0; }
+    .draft-banner {
+      margin: 14px 0 18px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      font-size: 0.92rem;
+    }
+    code {
+      background: #F1EFFB;
+      color: #4E37B5;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+    .note {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (max-width: 600px) {
+      main { padding: 20px 18px 28px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Kids Math</h1>
+    <div class="draft-banner">
+      <strong>DRAFT — NOT PUBLISHED.</strong> Replace every remaining <code>[BRACKETED PLACEHOLDER]</code>, confirm the publication/effective date, publish this policy publicly at the HTTPS URL below, and complete legal review before submitting to Google Play.
+    </div>
+
+    <div class="meta">
+      <div><strong>App Name:</strong> Kids Math (<code>com.skrninja.kidsmath</code>)</div>
+      <div><strong>Developer Brand:</strong> SkrNinja</div>
+      <div><strong>Legal Name:</strong> Sunil Kumar Rathour</div>
+      <div><strong>Effective Date:</strong> 2026-12-30 <span class="note">(confirm upon publication if published on a later date)</span></div>
+      <div><strong>Privacy Contact Email:</strong> <a href="mailto:rathoursunil1@gmail.com">rathoursunil1@gmail.com</a></div>
+      <div><strong>Postal Address:</strong> SAMALIYA COLONY, SUNEHRA WARD NO. 16, SABALGARH, MORENA, MADHYA PRADESH, 476229, INDIA</div>
+      <div><strong>Proposed Public Privacy Policy URL:</strong> <code>https://skr-ninja.github.io/privacy/kids-math/</code> <span class="note">(not yet live — returned HTTP 404 when checked on <code>2026-12-30</code>)</span></div>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      Kids Math is a child-focused, offline educational Android game designed for young children
+      (ages 3–8 years). We are committed to protecting
+      children's privacy and keeping the app simple, safe, and free of data collection.
+    </p>
+
+    <h2>2. Information We Collect</h2>
+    <p>
+      Based on our technical inspection of the current app build (<code>com.skrninja.kidsmath</code>,
+      <code>versionCode 1</code>, <code>versionName 1.0</code>):
+    </p>
+    <ul>
+      <li><strong>Personal Information:</strong> Kids Math does <strong>not</strong> collect, request, or transmit any personal information (such as name, email address, phone number, photos, audio recordings, precise or approximate location, or contacts).</li>
+      <li><strong>Permissions:</strong> The app requests <strong>zero</strong> Android runtime or user-facing permissions (no <code>INTERNET</code>, no <code>ACCESS_NETWORK_STATE</code>, no <code>AD_ID</code>, no camera, microphone, or location access). <span class="note"><em>(The merged manifest contains only the AndroidX signature-level internal permission <code>com.skrninja.kidsmath.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>.)</em></span></li>
+      <li><strong>Identifiers &amp; Diagnostics:</strong> The app does <strong>not</strong> collect device identifiers, Advertising IDs, IP addresses, or crash/usage telemetry.</li>
+    </ul>
+
+    <h2>3. Data Stored Locally on Your Device</h2>
+    <p>
+      Kids Math stores the following gameplay preferences and progress <strong>strictly locally</strong>
+      on your device using Android <code>SharedPreferences</code> (<code>MyPrefs</code>):
+    </p>
+    <ul>
+      <li>Master sound ON/OFF setting (<code>sound_enabled</code>).</li>
+      <li>Background music volume (<code>music_volume</code>).</li>
+      <li>Sound effects volume (<code>sfx_volume</code>).</li>
+      <li>High scores for the timed games (<code>add_Score_key</code>, <code>sub_Score_key</code>, <code>mul_Score_key</code>, <code>match_Score_key</code>, <code>compare_Score_key</code>).</li>
+    </ul>
+    <p>
+      This local data never leaves your device through the app and is <strong>not</strong> transmitted
+      to the developer or any third party.
+    </p>
+    <p class="note">
+      <strong>Note on Android Auto Backup:</strong> <code>android:allowBackup="true"</code> is currently
+      set in <code>AndroidManifest.xml</code>. On devices where the user has enabled Google Android
+      Backup, Android OS may back up local <code>SharedPreferences</code> to the user's private Google
+      account storage under Google's own privacy terms.
+    </p>
+
+    <h2>4. Advertising, Analytics, and Third-Party Sharing</h2>
+    <ul>
+      <li><strong>Advertising:</strong> Kids Math currently contains <strong>no advertising SDKs</strong> and displays <strong>no ads</strong>.</li>
+      <li><strong>Analytics &amp; Tracking:</strong> Kids Math contains <strong>no analytics, profiling, or tracking SDKs</strong>.</li>
+      <li><strong>Third-Party Sharing:</strong> We do <strong>not</strong> sell, rent, or share any user data with third parties.</li>
+    </ul>
+
+    <h2>5. External Links &amp; Parental Gate</h2>
+    <p>
+      Kids Math includes optional outbound links intended for parents (rating the app on Google Play
+      or opening this privacy policy once published). These links are placed behind a
+      <strong>parental math gate</strong> inside the Settings and Exit dialogs. Clicking those links
+      opens the Google Play Store or browser outside the app, where that external service's
+      privacy policy applies.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Kids Math is designed to be used by children under parental supervision without requiring any
+      account, sign-in, or submission of personal information. If you believe any personal information
+      was inadvertently provided to us (for example, via a support email from a parent), please contact
+      us at <a href="mailto:rathoursunil1@gmail.com">rathoursunil1@gmail.com</a> and we will promptly delete it.
+    </p>
+
+    <h2>7. Data Retention &amp; Deletion</h2>
+    <p>Because Kids Math stores game settings and high scores only on the user's device:</p>
+    <ul>
+      <li>You can reset or delete all locally stored data at any time by clearing the app's storage in <strong>Android Settings &rarr; Apps &rarr; Kids Math &rarr; Storage &rarr; Clear data</strong> or by uninstalling the app.</li>
+      <li>We do <strong>not</strong> maintain user accounts or remote databases.</li>
+    </ul>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      If our app's features or privacy practices ever change (for example, if new services are added
+      in a future release), we will update this policy, revise the <strong>Effective Date</strong>,
+      and update the Google Play Data Safety section accordingly.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>For privacy questions or parental requests, please contact:</p>
+    <ul>
+      <li><strong>Developer Brand:</strong> SkrNinja</li>
+      <li><strong>Legal Name:</strong> Sunil Kumar Rathour</li>
+      <li><strong>Email:</strong> <a href="mailto:rathoursunil1@gmail.com">rathoursunil1@gmail.com</a></li>
+      <li><strong>Address:</strong><br />
+        SAMALIYA COLONY, SUNEHRA WARD NO. 16,<br />
+        SABALGARH, MORENA,<br />
+        MADHYA PRADESH, 476229,<br />
+        INDIA
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
