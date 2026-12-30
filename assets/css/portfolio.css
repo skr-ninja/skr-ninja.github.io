@@ -19,3 +19,43 @@
 .apps-note{margin-top:18px;max-width:760px}
 @media(max-width:900px){.ai-grid{grid-template-columns:repeat(2,1fr)}.app-card{grid-template-columns:76px 1fr}.app-icon-placeholder{width:68px;height:68px}.app-side-note{grid-column:2;border-left:0;border-top:1px solid var(--line);padding:14px 0 0}}
 @media(max-width:680px){.ai-lab,.applications{padding:80px 0}.ai-grid{grid-template-columns:1fr}.app-card{grid-template-columns:1fr;padding:22px}.app-side-note{grid-column:1}.app-actions{align-items:flex-start;flex-direction:column}}
+
+/* Typography refinement: improve readability across desktop and mobile */
+body{font-size:16px}
+.nav{font-size:13px;gap:23px}
+.eyebrow{font-size:11px}
+.section-kicker{font-size:11px}
+.hero-lede{font-size:17px;line-height:1.85}
+.hero-meta{font-size:10px}
+.intro-body{font-size:16px;line-height:1.9}
+.principles h3{font-size:17px}
+.principles p{font-size:14px;line-height:1.7}
+.section-heading>p{font-size:14px;line-height:1.8}
+.skill-card h3{font-size:18px}
+.skill-card p{font-size:14px;line-height:1.75}
+.ai-grid article>span{font-size:10px}
+.ai-grid h3{font-size:17px}
+.ai-grid p{font-size:14px;line-height:1.75}
+.project-tags{font-size:10px}
+.project-main h3{font-size:23px}
+.project-main p{font-size:14px;line-height:1.8}
+.project-stack{font-size:10px}
+.approach-steps p{font-size:14px;line-height:1.8}
+.contact-panel>p{font-size:15px;line-height:1.8}
+.button{font-size:13px}
+.app-details p,.apps-note{font-size:14px;line-height:1.8}
+.policy-pending,.app-status{font-size:12px}
+.app-side-note>span{font-size:10px}
+.app-side-note b{font-size:11px}
+.footer{font-size:12px}
+@media(max-width:900px){.nav{gap:15px}.hero-lede{font-size:16px}}
+@media(max-width:680px){
+ .nav{font-size:15px;gap:19px}
+ .hero-lede{font-size:16px}
+ .hero-meta{font-size:10px}
+ .intro-body{font-size:15px}
+ .principles p,.skill-card p,.ai-grid p,.project-main p,.approach-steps p{font-size:14px}
+ .section-heading>p{font-size:14px}
+ .project-stack{font-size:9px}
+ .footer{font-size:11px}
+}
