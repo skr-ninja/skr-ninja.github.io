@@ -59,3 +59,35 @@ body{font-size:16px}
  .project-stack{font-size:9px}
  .footer{font-size:11px}
 }
+
+
+/* Modern product-inspired visual refresh */
+:root{--font:"Geist","Inter",sans-serif;--mono:"Geist Mono","DM Mono",monospace;--bg:#080a12;--text:#f5f7ff;--muted:#a4aec2;--line:rgba(173,190,230,.13);--blue:#8b9cff;--cyan:#76e7df}
+body{font-family:var(--font);background:radial-gradient(ellipse at 14% 4%,rgba(82,103,207,.14),transparent 34rem),radial-gradient(ellipse at 88% 35%,rgba(59,164,174,.08),transparent 31rem),var(--bg);letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.site-header{background:rgba(8,10,18,.78);border-bottom-color:rgba(173,190,230,.1);backdrop-filter:blur(22px) saturate(150%)}
+.brand{font-size:13px;letter-spacing:.09em}.brand-mark{border-radius:10px;background:linear-gradient(145deg,rgba(139,156,255,.16),rgba(118,231,223,.07))}
+.nav{font-size:13px;letter-spacing:-.01em}.nav-cta{border-radius:999px;padding:10px 17px;background:rgba(139,156,255,.08);border-color:rgba(139,156,255,.28)}
+.hero{min-height:790px}.hero h1,.intro h2,.section-heading h2,.approach h2,.contact h2{font-family:"Space Grotesk",var(--font);font-weight:600;letter-spacing:-.065em}
+.hero h1{font-size:clamp(56px,7vw,94px);line-height:1.01;margin-top:25px}.hero-lede{max-width:550px;color:#b3bdd0;font-size:18px;line-height:1.8;letter-spacing:-.018em}
+.button{border-radius:999px;padding:14px 21px;transition:transform .22s ease,box-shadow .22s ease}.button:hover{transform:translateY(-2px)}
+.button-primary{background:linear-gradient(115deg,#7188ff,#8b78ed 58%,#69d9d2);box-shadow:0 12px 34px rgba(102,120,240,.22);color:#080b16}
+.button-quiet{border-radius:999px;background:rgba(255,255,255,.025)}
+.visual-frame{border-radius:34px;border-color:rgba(139,156,255,.2);background:radial-gradient(ellipse at 50% 45%,rgba(92,111,204,.2),transparent 65%),rgba(10,14,25,.5);box-shadow:inset 0 1px rgba(255,255,255,.035),0 25px 90px rgba(0,0,0,.18)}
+.float-chip{border-radius:999px;padding:11px 16px;background:rgba(15,22,39,.86);border-color:rgba(139,156,255,.22);backdrop-filter:blur(12px);font-size:12px}
+.intro,.expertise,.work,.approach,.ai-lab,.applications{padding-top:120px;padding-bottom:120px}
+.intro h2,.section-heading h2,.approach h2,.contact h2{font-size:clamp(38px,4.6vw,60px);line-height:1.12}
+.intro-body{font-size:16px;line-height:1.9;color:#b0bbcf}
+.principles article,.skill-card,.ai-grid article{border-radius:16px;background:linear-gradient(145deg,rgba(20,28,46,.82),rgba(11,16,29,.86));border-color:rgba(173,190,230,.12);box-shadow:inset 0 1px rgba(255,255,255,.025),0 12px 36px rgba(0,0,0,.1);transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.principles article:hover,.skill-card:hover,.ai-grid article:hover{transform:translateY(-5px);border-color:rgba(118,231,223,.32);background:linear-gradient(145deg,rgba(25,35,57,.92),rgba(12,18,32,.94))}
+.principles h3,.skill-card h3,.ai-grid h3{font-family:"Space Grotesk",var(--font);font-weight:600;letter-spacing:-.035em}
+.skill-card{min-height:210px;padding:26px}.skill-icon{display:grid;place-items:center;width:44px;height:44px;margin:20px 0 15px;border-radius:13px;background:rgba(118,231,223,.08);font-size:23px}
+.skill-card p,.ai-grid p,.principles p{color:#aab5c9}.ai-grid article{min-height:205px;padding:25px}.ai-grid h3{margin-top:30px}
+.project-card{padding:36px 0}.project-main h3{font-family:"Space Grotesk",var(--font);font-size:25px;font-weight:600;letter-spacing:-.04em}
+.project-art{height:165px;border-radius:16px;background:radial-gradient(circle at 50% 45%,rgba(91,113,207,.2),rgba(9,14,26,.45) 72%);border-color:rgba(139,156,255,.16)}
+.mini-window{border-radius:9px}.app-card{border-radius:18px;padding:30px;background:linear-gradient(120deg,rgba(20,30,50,.94),rgba(11,17,30,.94));border-color:rgba(139,156,255,.2)}
+.app-icon-placeholder{border-radius:22px}.app-details h3{font-family:"Space Grotesk",var(--font);letter-spacing:-.04em}
+.approach-steps>div{padding:21px 0}.contact-panel{border-radius:22px;padding:72px 70px;background:radial-gradient(ellipse at 90% 8%,rgba(112,125,235,.2),transparent 44%),linear-gradient(120deg,#121b30,#0b1220);border-color:rgba(139,156,255,.23)}
+.contact h2{max-width:680px}.contact-panel>p{font-size:16px;color:#b1bdd1}.footer{min-height:115px}
+@media(max-width:900px){.hero{min-height:720px}.hero h1{font-size:clamp(54px,8vw,78px)}.intro,.expertise,.work,.approach,.ai-lab,.applications{padding-top:90px;padding-bottom:90px}}
+@media(max-width:680px){.hero{padding-top:125px}.hero h1{font-size:clamp(48px,12.5vw,68px)}.hero-lede{font-size:16px}.intro,.expertise,.work,.approach,.ai-lab,.applications{padding-top:78px;padding-bottom:78px}.principles article,.skill-card,.ai-grid article{border-radius:14px}.contact-panel{padding:42px 25px;border-radius:18px}.nav-cta{border-radius:999px;text-align:center}}
+@media(prefers-reduced-motion:reduce){.button,.principles article,.skill-card,.ai-grid article{transition:none}}
